@@ -1,4 +1,4 @@
-**English** | [Português (Brasil)](docs/user/README.pt-BR.md) | [Español](docs/user/README.es.md) | [Català](docs/user/README.ca.md) | [Italiano](docs/user/README.it.md) | [简体中文](docs/user/README.zh-CN.md) | [Русский](docs/user/README.ru.md) | [Bahasa Indonesia](docs/user/README.id.md) | [Polski](docs/user/README.pl.md) | [日本語](docs/user/README.ja.md)
+**English** | [Português (Brasil)](docs/user/README.pt-BR.md) | [Español](docs/user/README.es.md) | [Català](docs/user/README.ca.md) | [Italiano](docs/user/README.it.md) | [简体中文](docs/user/README.zh-CN.md) | [Русский](docs/user/README.ru.md) | [Bahasa Indonesia](docs/user/README.id.md) | [Polski](docs/user/README.pl.md) | [日本語](docs/user/README.ja.md) | [العربية](docs/user/README.ar.md) | [Ελληνικά](docs/user/README.el.md) | [Türkçe](docs/user/README.tr.md) | [עברית](docs/user/README.he.md) | [Deutsch](docs/user/README.de.md)
 
 # About
 
@@ -11,8 +11,6 @@ The relinker-only build runs on macOS, including Apple silicon.
 New to this? Double-click **Check-My-PC.cmd** first; it tells you what to install or switch on. Then start this fork's Windows engine and local library app with **`docker compose up`**, which downloads ready-made images instead of compiling. To build everything from source instead, run **`docker compose -f compose.yaml -f compose.build.yml up --build`**. Each engine build uses the upstream revision this fork was tested with (`tools/engine/upstream.lock`) and merges the fork's launcher features. Stop its containers/network with **`docker compose down`**; game data and settings are retained. See [Docker setup and limitations](docs/user/DOCKER.md), and the web app's **About** tab, before sharing a build.
 
 [**Web converter**](https://boykopovar.github.io/AnyPS5/) - files stay on your device.
-
-![anyps5_collage1](https://github.com/user-attachments/assets/ed2f0b2d-33d3-46d7-ab88-767ca872fc99)
 
 Includes a [relinker](core/relinker) that converts executable to the target system's native format and implementations of [system prx libraries](core/libs/prx) suitable for dynamic linking. No emulation or separate runtime process.
 
